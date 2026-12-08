@@ -1,1 +1,29 @@
-<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>PROJECT: LAST DAWN</title><link rel="stylesheet" href="style.css"><body><canvas id="g"></canvas><div id="intro"><main><small>SURVIVAL HORROR • CHAPTER 01</small><h1>PROJECT: <em>LAST DAWN</em></h1><h3>THE QUARANTINE ISLAND</h3><p>Mbul dan Lila terjebak di pulau yang ditutup akibat wabah misterius. Jelajahi pulau, cari petunjuk, dan temukan jalan keluar.</p><button id="start">MULAI CERITA</button><p class="help">Laptop: WASD bergerak • Mouse bidik/tembak • R reload • E interaksi.<br>HP: joystick kiri, tombol TEMBAK dan AKSI.</p></main></div><div id="hud" class="hide"><header>LAST DAWN <span>HP <b id="hp">100</b>　 AMMO <b id="ammo">12/72</b></span></header><aside><small>MISI</small><b id="obj">Keluar dari pantai bersama Lila</b><div class="bar"><i id="bar"></i></div><small id="loc">SOUTH BEACH</small></aside><div id="talk" class="hide"><b id="who"></b><p id="words"></p><button id="next">LANJUT</button></div><div id="toast"></div><div class="mobile"><div id="stick"><i id="knob"></i></div><button id="fire">TEMBAK</button><button id="act">AKSI</button><button id="reload">R</button></div><footer>WASD • MOUSE • E INTERAKSI • R RELOAD</footer></div><script src="game.js"></script></body></html>
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>PROJECT LAST DAWN — 3D Island</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading"><div class="load-title">PROJECT LAST DAWN</div><div class="load-sub">Memuat pulau karantina...</div><div class="load-bar"><i></i></div><small>Model karakter 3D membutuhkan koneksi internet.</small></div>
+<div id="game"></div>
+<div id="hud">
+  <div class="brand">LAST DAWN <span>CHAPTER 01 · QUARANTINE ISLAND</span></div>
+  <div class="stats"><div class="stat"><label>HEALTH</label><b id="health">100</b><div class="meter"><i id="healthbar"></i></div></div><div class="stat"><label>AMMO</label><b id="ammo">12 / 60</b></div><div class="stat"><label>PARTNER</label><b id="partner">LILA: AMAN</b></div></div>
+  <div class="mission"><small>OBJECTIVE</small><b id="objective">Cari radio darurat di desa nelayan.</b><span id="area">PANTAI SELATAN</span></div>
+  <div class="hint" id="hint">WASD bergerak · Mouse arahkan kamera · Klik kiri menembak · E interaksi · R isi ulang</div>
+</div>
+<div id="crosshair">+</div>
+<div id="toast"></div>
+<div id="mobile">
+  <div id="stick"><div id="knob"></div></div>
+  <div class="mobile-actions"><button id="shoot">FIRE</button><button id="reload">RELOAD</button><button id="interact">USE</button></div>
+</div>
+<div id="startscreen"><div class="panel"><p class="eyebrow">SURVIVAL HORROR · 3D BROWSER GAME</p><h1>PROJECT<br><em>LAST DAWN</em></h1><p>Mbul dan Lila terdampar di pulau yang dikarantina setelah wabah misterius menyebar. Temukan radio, cari petunjuk, dan bertahan hidup.</p><button id="start">MULAI PERJALANAN</button><small>Disarankan menggunakan laptop. Di HP gunakan joystick layar.</small></div></div>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+<script type="module" src="game.js"></script>
+</body></html>
