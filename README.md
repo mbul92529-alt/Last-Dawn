@@ -1,14 +1,11 @@
-# PROJECT: LAST DAWN
-Prototype survival-horror 2D top-down untuk laptop dan HP.
+# PROJECT: LAST DAWN — THE QUARANTINE ISLAND
+Prototype survival horror browser game.
 
-## Cara menjalankan
-Ekstrak ZIP, lalu buka `index.html` di browser modern. Untuk online, unggah seluruh isi folder ke repository GitHub baru bernama `PROJECT-LAST-DAWN`.
+- Map pulau besar 5200 x 3800 dengan lima lokasi: South Beach, Fishing Village, Old Clinic, Radio Station, Evacuation Pier.
+- Mbul sebagai karakter utama. Lila mengikuti pemain dan membantu menyerang zombie.
+- Chapter 01 memiliki dialog, objektif, item kunci, medis, radio, dan bahan bakar.
+- Laptop: WASD/panah, mouse untuk arah tembakan, klik menembak, E interaksi, R reload.
+- HP: joystick, TEMBAK, AKSI, R.
 
-## Kontrol
-- Laptop: WASD/tombol panah bergerak, mouse membidik dan menembak, R reload.
-- HP: joystick kiri, tombol TEMBAK dan RELOAD.
-
-## GitHub Pages
-Repository → Settings → Pages → Deploy from a branch → Branch `main`, folder `/root` → Save.
-
-Catatan: ini prototype browser, bukan aplikasi native Windows/Android dan belum setara game AAA. Tidak menggunakan aset eksternal atau backend.
+Buka index.html di browser. Untuk GitHub Pages unggah semua file ke repository, lalu Settings > Pages > Deploy from a branch > main > /root.
+Catatan: prototype 2D top-down browser, bukan aplikasi native atau game AAA.
